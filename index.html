@@ -42,10 +42,9 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-top">
-        <img class="icon" src="assets/icon.png" alt="Ionly app icon" />
         <span class="slogan"><span class="pulse-dot"></span>Your files, your eyes</span>
       </div>
-      <h1>Hide your private files<br />behind a password</h1>
+      <h1>Hide your private files <span class="ink-muted">behind a password</span></h1>
       <p class="lede">
         Ionly keeps your private documents and media files away from prying
         eyes — encrypted on your own computer.
@@ -66,7 +65,10 @@
             </div>
             <input type="hidden" name="ml-submit" value="1" />
             <div class="ml-form-embedSubmit">
-              <button type="submit" class="btn primary">Notify me at launch</button>
+              <button type="submit" class="btn primary">
+                Notify me at launch
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
               <button disabled="disabled" style="display: none;" type="button" class="loading">Sending…</button>
             </div>
             <input type="hidden" name="anticsrf" value="true" />
@@ -89,49 +91,66 @@
 
   <section class="about" id="about">
     <div class="wrap">
-      <div class="eyebrow"><span class="eyebrow-pill"><span class="pulse-dot"></span>What is Ionly</span></div>
-      <h2>For files you'd rather keep private</h2>
-      <p class="about-lede">
-        Ionly is a simple, private file manager for your Mac. Keep your personal files
-        somewhere only you can access — from contracts and financial documents to health
-        records and holiday photos. Protected by a password, your files remain hidden
-        from other people using your computer.
-      </p>
+      <div class="about-head">
+        <div class="eyebrow"><span class="eyebrow-pill"><span class="pulse-dot"></span>What is Ionly</span></div>
+      </div>
 
-      <div class="grid">
-        <div class="card">
-          <div class="glyph">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+      <div class="split">
+        <div class="panel-dark">
+          <h2>For files you'd rather <span class="accent">keep private</span></h2>
+          <p>
+            Ionly is a simple, private file manager for your Mac. Keep your personal files
+            somewhere only you can access — from contracts and financial documents to health
+            records and holiday photos. Protected by a password, your files remain hidden
+            from other people using your computer.
+          </p>
+          <div class="panel-actions">
+            <a class="btn" href="#features">See features</a>
+            <a class="btn btn-ghost" href="#security">See security</a>
           </div>
-          <h3>Business &amp; client files</h3>
-          <p>Contracts, invoices, anything confidential for work.</p>
         </div>
 
-        <div class="card">
-          <div class="glyph">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+        <div class="use-cases">
+          <div class="use-case">
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div>
+              <h3>Business &amp; client files</h3>
+              <p>Contracts, invoices, anything confidential for work.</p>
+            </div>
           </div>
-          <h3>Personal &amp; health records</h3>
-          <p>Paperwork you'd rather not leave lying around.</p>
-        </div>
 
-        <div class="card">
-          <div class="glyph">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+          <div class="use-case">
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div>
+              <h3>Personal &amp; health records</h3>
+              <p>Paperwork you'd rather not leave lying around.</p>
+            </div>
           </div>
-          <h3>Photos that are just yours</h3>
-          <p>Holiday pictures, family videos — private simply because you want them to be.</p>
+
+          <div class="use-case">
+            <div class="glyph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <div>
+              <h3>Photos that are just yours</h3>
+              <p>Holiday pictures, family videos — private simply because you want them to be.</p>
+            </div>
+          </div>
         </div>
       </div>
 
-      <p class="about-note">Share a computer with family or coworkers? Up to 5 people can each have their own private vault on the same Mac.</p>
+      <p class="about-note">Share a computer with others? Create up to 5 private vaults.</p>
     </div>
   </section>
 
   <section class="features" id="features">
     <div class="wrap">
       <div class="eyebrow"><span class="eyebrow-pill"><span class="pulse-dot"></span>Features</span></div>
-      <h2>Built to be used, not administered</h2>
+      <h2>Built to be used, <span class="accent">not administered</span></h2>
       <div class="grid">
 
         <div class="card">
@@ -144,10 +163,10 @@
 
         <div class="card">
           <div class="glyph">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12h8M8 8h8M8 16h5"/></svg>
           </div>
-          <h3>Nothing leaves your computer</h3>
-          <p>No cloud sync, no analytics, no servers. Your encrypted files stay on the machine you added them on.</p>
+          <h3>Browse, don't dig through folders</h3>
+          <p>A real gallery with thumbnails, folders, search and sorting — and a built-in viewer for images, video and PDFs.</p>
         </div>
 
         <div class="card">
@@ -160,10 +179,10 @@
 
         <div class="card">
           <div class="glyph">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 12h8M8 8h8M8 16h5"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
           </div>
-          <h3>Browse, don't dig through folders</h3>
-          <p>A real gallery with thumbnails, folders, search and sorting — and a built-in viewer for images, video and PDFs.</p>
+          <h3>Nothing leaves your computer</h3>
+          <p>No cloud sync, no analytics, no servers. Your encrypted files stay on the machine you added them on.</p>
         </div>
 
         <div class="card">
@@ -186,17 +205,32 @@
     </div>
   </section>
 
-  <section class="security" id="security">
+  <section class="security security-band" id="security">
     <div class="wrap">
       <div class="eyebrow"><span class="eyebrow-pill"><span class="pulse-dot"></span>Security</span></div>
-      <h2>How Ionly actually protects your files</h2>
-      <ul>
-        <li><span class="dot"></span> Each file is encrypted with AES-256-GCM, using its own key — so one leaked key never exposes everything.</li>
-        <li><span class="dot"></span> Your password never leaves your computer. It's run through scrypt, a slow key-derivation function built to resist brute-force cracking, to unlock your personal encryption key.</li>
-        <li><span class="dot"></span> File names, folders and dates are encrypted too — not just the contents.</li>
-        <li><span class="dot"></span> Tampering or truncating a file is detected automatically, not silently accepted.</li>
-        <li><span class="dot"></span> The app runs a small local server used only by Ionly itself, locked to your own computer — it never accepts a connection from anywhere else.</li>
-      </ul>
+      <h2>How Ionly actually <span class="accent">protects your files</span></h2>
+      <div class="security-grid">
+        <div class="security-item">
+          <span class="num">01</span>
+          <p>Each file is encrypted with AES-256-GCM, using its own key — so one leaked key never exposes everything.</p>
+        </div>
+        <div class="security-item">
+          <span class="num">02</span>
+          <p>Your password never leaves your computer. It's run through scrypt, a slow key-derivation function built to resist brute-force cracking, to unlock your personal encryption key.</p>
+        </div>
+        <div class="security-item">
+          <span class="num">03</span>
+          <p>File names, folders and dates are encrypted too — not just the contents.</p>
+        </div>
+        <div class="security-item">
+          <span class="num">04</span>
+          <p>Tampering or truncating a file is detected automatically, not silently accepted.</p>
+        </div>
+        <div class="security-item">
+          <span class="num">05</span>
+          <p>The app runs a small local server used only by Ionly itself, locked to your own computer — it never accepts a connection from anywhere else.</p>
+        </div>
+      </div>
       <p class="fine">
         There is no password recovery. If you forget your password, your files cannot be
         recovered by Ionly, by us, or by anyone else — that's the trade-off of real encryption.

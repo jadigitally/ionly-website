@@ -1,66 +1,102 @@
-/* Ionly marketing site — same palette as the app (see Ionly/CLAUDE.md). */
+/* Ionly marketing site — bold/modern pass, round 2. Palette mirrors the app
+   (see Ionly/CLAUDE.md) but pushed richer for a marketing page: a dark,
+   saturated green for headlines and accents, a warm off-white page (never
+   pure white), and a fixed near-black-green panel used as a deliberate
+   contrast block regardless of site theme. */
 
 :root {
-  --bg: linear-gradient(180deg, #f3f3f3 0%, #eef1f1 100%);
+  --bg: #f5f5f6;
   --surface: #ffffff;
-  --card-bg: linear-gradient(135deg, #ffffff 0%, #eef2f2 100%);
-  --border: #e3e7e7;
-  --text: #15191a;
-  --muted: #5c6668;
-  --green: #3f6f63;
-  --green-hover: #2b4f46;
-  --green-tint: #e9f0ee;
-  --shadow-sm: 0 1px 2px rgba(21, 25, 26, 0.08);
-  --shadow-md: 0 8px 24px rgba(21, 25, 26, 0.1);
-  --radius: 14px;
-  --radius-sm: 8px;
-  --max-width: 960px;
+  --surface-2: #ebebef;
+  --card-bg: #ffffff;
+  --border: #e2e2e7;
+  --text: #1c2220;
+  --heading: #142822;
+  --muted: #62676a;
+  --green: #142822;
+  --green-hover: #0f1e1a;
+  --green-tint: #e6efec;
+  --on-green: #ffffff;
+  --lime: #c7f36a;
+  --lime-ink: #1e3d34;
+  --bright-green: #75deb5;
+  --panel-bg: #142822;
+  --panel-text: #f1efe6;
+  --panel-muted: #aab8b1;
+  --panel-border: rgba(241, 239, 230, 0.12);
+  --shadow-sm: 0 1px 2px rgba(20, 24, 22, 0.06);
+  --shadow-md: 0 10px 32px rgba(20, 24, 22, 0.1);
+  --radius: 20px;
+  --radius-sm: 12px;
+  --max-width: 1120px;
+  --max-width-narrow: 720px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: linear-gradient(180deg, #14241f 0%, #0d1714 100%);
-    --surface: #17251f;
-    --card-bg: linear-gradient(160deg, #1b2f28 0%, #0f1b17 100%);
-    --border: #27372f;
-    --text: #f2ede2;
-    --muted: #a79f8f;
-    --green: #5fa393;
-    --green-hover: #7bbcac;
-    --green-tint: #16251f;
+    --bg: #242424;
+    --surface: #2b2b2d;
+    --surface-2: #323234;
+    --card-bg: #2b2b2d;
+    --border: #3a3a3d;
+    --text: #e9e8e3;
+    --heading: #f1efe6;
+    --muted: #a3a9a5;
+    --green: #3fae8c;
+    --green-hover: #55c29f;
+    --green-tint: #1c322b;
+    --on-green: #10201b;
+    --panel-bg: #1a2e27;
+    --panel-text: #f1efe6;
+    --panel-muted: #9fb0a8;
+    --panel-border: rgba(241, 239, 230, 0.1);
     --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 10px 32px rgba(0, 0, 0, 0.4);
   }
 }
 
 /* Manual theme switch (header button) overrides the system preference above,
    regardless of which way prefers-color-scheme points. */
 :root[data-theme="light"] {
-  --bg: linear-gradient(180deg, #f3f3f3 0%, #eef1f1 100%);
+  --bg: #f5f5f6;
   --surface: #ffffff;
-  --card-bg: linear-gradient(135deg, #ffffff 0%, #eef2f2 100%);
-  --border: #e3e7e7;
-  --text: #15191a;
-  --muted: #5c6668;
-  --green: #3f6f63;
-  --green-hover: #2b4f46;
-  --green-tint: #e9f0ee;
-  --shadow-sm: 0 1px 2px rgba(21, 25, 26, 0.08);
-  --shadow-md: 0 8px 24px rgba(21, 25, 26, 0.1);
+  --surface-2: #ebebef;
+  --card-bg: #ffffff;
+  --border: #e2e2e7;
+  --text: #1c2220;
+  --heading: #142822;
+  --muted: #62676a;
+  --green: #142822;
+  --green-hover: #0f1e1a;
+  --green-tint: #e6efec;
+  --on-green: #ffffff;
+  --panel-bg: #142822;
+  --panel-text: #f1efe6;
+  --panel-muted: #aab8b1;
+  --panel-border: rgba(241, 239, 230, 0.12);
+  --shadow-sm: 0 1px 2px rgba(20, 24, 22, 0.06);
+  --shadow-md: 0 10px 32px rgba(20, 24, 22, 0.1);
 }
 
 :root[data-theme="dark"] {
-  --bg: linear-gradient(180deg, #14241f 0%, #0d1714 100%);
-  --surface: #17251f;
-  --card-bg: linear-gradient(160deg, #1b2f28 0%, #0f1b17 100%);
-  --border: #27372f;
-  --text: #f2ede2;
-  --muted: #a79f8f;
-  --green: #5fa393;
-  --green-hover: #7bbcac;
-  --green-tint: #16251f;
+  --bg: #242424;
+  --surface: #2b2b2d;
+  --surface-2: #323234;
+  --card-bg: #2b2b2d;
+  --border: #3a3a3d;
+  --text: #e9e8e3;
+  --heading: #f1efe6;
+  --muted: #a3a9a5;
+  --green: #3fae8c;
+  --green-hover: #55c29f;
+  --green-tint: #1c322b;
+  --on-green: #10201b;
+  --panel-bg: #1a2e27;
+  --panel-text: #f1efe6;
+  --panel-muted: #9fb0a8;
+  --panel-border: rgba(241, 239, 230, 0.1);
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 32px rgba(0, 0, 0, 0.4);
 }
 
 * {
@@ -86,6 +122,12 @@ body {
   line-height: 1.55;
 }
 
+h1, h2, h3 {
+  color: var(--heading);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
 a {
   color: var(--green);
 }
@@ -96,14 +138,20 @@ a {
   padding: 0 24px;
 }
 
+.ink-muted {
+  color: var(--muted);
+  font-weight: 700;
+}
+
 /* ---------------------------------------------------------------- header */
 
 header {
   position: sticky;
   top: 0;
   z-index: 50;
-  padding: 18px 0;
-  background: var(--surface);
+  padding: 16px 0;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
 }
 
@@ -119,18 +167,18 @@ header .wrap {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-weight: 700;
-  font-size: 18px;
-  letter-spacing: -0.01em;
-  color: var(--text);
+  font-weight: 800;
+  font-size: 19px;
+  letter-spacing: -0.02em;
+  color: var(--heading);
   text-decoration: none;
   width: fit-content;
 }
 
 .brand img {
-  width: 28px;
-  height: 28px;
-  border-radius: 7px;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
 }
 
 .header-right {
@@ -142,31 +190,31 @@ header .wrap {
 .nav {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 22px;
 }
 
 .nav a {
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 650;
   color: var(--muted);
   text-decoration: none;
 }
 
 .nav a:hover {
-  color: var(--text);
+  color: var(--heading);
 }
 
 .theme-toggle {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 36px;
-  height: 36px;
+  width: 38px;
+  height: 38px;
   padding: 0;
-  border-radius: var(--radius-sm);
+  border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--surface);
-  color: var(--text);
+  color: var(--heading);
   cursor: pointer;
 }
 
@@ -196,75 +244,101 @@ header .wrap {
 /* ------------------------------------------------------------------- hero */
 
 .hero {
+  position: relative;
   text-align: center;
-  padding: 64px 0 56px;
+  padding: 88px 0 64px;
+  overflow: hidden;
+}
+
+/* A soft, restrained brand-color glow behind the hero — the only decorative
+   flourish on the page, kept subtle so it reads as "bold" rather than loud. */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: -220px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 900px;
+  height: 500px;
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--bright-green) 24%, transparent) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero .wrap {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-top {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  margin-bottom: 28px;
-}
-
-.hero .icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 11px;
-  box-shadow: var(--shadow-md);
-}
-
-.hero h1 {
-  font-size: clamp(32px, 5vw, 48px);
-  line-height: 1.1;
-  letter-spacing: -0.02em;
-  margin: 0 0 12px;
+  margin-bottom: 24px;
 }
 
 .slogan {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  color: var(--green);
-  background: var(--green-tint);
+  gap: 9px;
+  color: var(--heading);
+  background: var(--surface);
   border: 1px solid var(--border);
-  padding: 4px 14px 4px 12px;
+  box-shadow: var(--shadow-sm);
+  padding: 7px 16px 7px 12px;
   border-radius: 999px;
   font-size: 13px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
-/* Small "this is live" indicator — a lime dot with a soft breathing glow,
-   used in the slogan badge and the section eyebrows. */
+/* Small "this is live" indicator — a bright-green dot with a soft breathing
+   glow, used in the slogan badge and the section eyebrows. Same color and
+   glow in both themes — unlike most accents here, this one doesn't flip. */
 .pulse-dot {
   display: inline-block;
   flex: none;
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #c5f36b;
+  background: var(--bright-green);
   animation: pulse-glow 2.6s ease-in-out infinite;
 }
 
 @keyframes pulse-glow {
   0%, 100% {
-    box-shadow: 0 0 0 0 rgba(197, 243, 107, 0.5);
+    box-shadow: 0 0 0 0 rgba(117, 222, 181, 0.5);
     opacity: 0.8;
   }
   50% {
-    box-shadow: 0 0 7px 3px rgba(197, 243, 107, 0.55);
+    box-shadow: 0 0 7px 3px rgba(117, 222, 181, 0.45);
     opacity: 1;
+  }
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 68px);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  margin: 0 0 20px;
+}
+
+/* On mobile the headline wraps naturally, as many lines as it needs. On
+   desktop it's forced to the same two lines as the old <br> markup, without
+   actually using one. */
+@media (min-width: 721px) {
+  .hero h1 .ink-muted {
+    display: block;
   }
 }
 
 .hero p.lede {
   max-width: 560px;
-  margin: 0 auto 32px;
+  margin: 0 auto 36px;
   color: var(--muted);
-  font-size: 18px;
+  font-size: 19px;
+  font-weight: 500;
 }
 
 .badge-row {
@@ -272,26 +346,39 @@ header .wrap {
   justify-content: center;
   gap: 10px;
   flex-wrap: wrap;
-  margin-top: 28px;
+  margin-top: 32px;
 }
 
 .badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font-size: 13px;
-  color: var(--muted);
+  font-weight: 650;
+  color: var(--text);
   border: 1px solid var(--border);
   background: var(--surface);
-  padding: 6px 12px;
+  padding: 7px 14px;
   border-radius: 999px;
+}
+
+.badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  flex: none;
 }
 
 /* ------------------------------------------------------------------ form */
 
 .signup {
   display: flex;
-  gap: 8px;
+  gap: 10px;
   justify-content: center;
   flex-wrap: wrap;
-  max-width: 420px;
+  max-width: 440px;
   margin: 0 auto;
 }
 
@@ -311,8 +398,8 @@ header .wrap {
 
 .signup input[type="email"] {
   width: 100%;
-  padding: 13px 16px;
-  border-radius: var(--radius-sm);
+  padding: 14px 18px;
+  border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text);
@@ -320,7 +407,7 @@ header .wrap {
 }
 
 .signup-wrap {
-  max-width: 420px;
+  max-width: 440px;
   margin: 0 auto;
 }
 
@@ -338,98 +425,250 @@ header .wrap {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 13px 22px;
-  border-radius: var(--radius-sm);
-  border: none;
+  gap: 8px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: 2px solid transparent;
   background: var(--green);
-  color: #ffffff;
+  color: var(--on-green);
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 700;
+  text-decoration: none;
   cursor: pointer;
-  transition: background 0.15s ease;
+  transition: background 0.15s ease, transform 0.15s ease, border-color 0.15s ease;
   white-space: nowrap;
+}
+
+.btn svg {
+  flex: none;
 }
 
 .btn:hover {
   background: var(--green-hover);
+  transform: translateY(-1px);
+}
+
+/* Secondary (outline) button, on the page's own light-grey background. */
+.btn-ghost {
+  background: var(--bg);
+  color: var(--green);
+  border-color: var(--green);
+}
+
+.btn-ghost:hover {
+  background: var(--green-tint);
+}
+
+/* Inside the fixed-dark panel the background is dark green instead of the
+   page's light grey, so a button's colors flip to match: a bright-green
+   primary with dark-green text, and a white outline for the secondary
+   button, rather than the page-level colors above. */
+.panel-dark .btn:not(.btn-ghost) {
+  background: var(--bright-green);
+  color: #142822;
+}
+
+.panel-dark .btn:not(.btn-ghost):hover {
+  background: color-mix(in srgb, var(--bright-green) 85%, white);
+}
+
+.panel-dark .btn-ghost {
+  background: var(--panel-bg);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.panel-dark .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .form-note {
   font-size: 13px;
   color: var(--muted);
-  margin-top: 12px;
+  margin-top: 14px;
 }
 
 .form-success {
   color: var(--green);
-  font-weight: 600;
+  font-weight: 700;
   margin: 0;
 }
 
-/* -------------------------------------------------------------- features */
+/* --------------------------------------------------------- eyebrow label */
 
-.features {
-  padding: 48px 0;
-  border-top: 1px solid var(--border);
+/* Small accent label above a section heading. */
+.eyebrow {
+  text-align: center;
+  margin: 0 0 16px;
+}
+
+.eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 750;
+  color: var(--heading);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  background: var(--green-tint);
+  border-radius: 999px;
+  padding: 6px 15px 6px 13px;
+}
+
+/* two-tone section headings: the accented word/line is wrapped in <span class="accent">.
+   Same dark-green + grey pairing as the hero headline. (No ".about h2" entry:
+   the only h2 inside .about is .panel-dark's own, which has its own rule —
+   including it here would double-match that heading with the wrong color.) */
+.features h2 .accent,
+.faq h2 .accent,
+.security-band h2 .accent {
+  color: var(--muted);
+}
+
+/* The eyebrow pill's dot reuses the same theme-invariant bright-green as
+   .pulse-dot above (and needs no separate rule), but is listed here anyway
+   since it's a different element matched by a different selector. */
+.eyebrow-pill .pulse-dot {
+  background: var(--bright-green);
 }
 
 .features h2,
-.security h2,
-.faq h2,
-.about h2 {
+.faq h2 {
   text-align: center;
-  font-size: 28px;
-  letter-spacing: -0.01em;
-  margin: 0 0 40px;
+  font-size: clamp(28px, 4vw, 38px);
+  margin: 0 0 44px;
 }
 
 /* ---------------------------------------------------------------- about */
 
 .about {
-  padding: 48px 0;
-  border-top: 1px solid var(--border);
+  padding: 56px 0 72px;
 }
 
-.about h2 {
-  margin-bottom: 20px;
-}
-
-.about-lede {
-  max-width: 600px;
-  margin: 0 auto 36px;
+.about-head {
   text-align: center;
+  margin-bottom: 36px;
+}
+
+.about-head h2 {
+  font-size: clamp(28px, 4vw, 38px);
+  margin: 0 auto;
+  max-width: 640px;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.panel-dark {
+  background: var(--panel-bg);
+  color: var(--panel-text);
+  border-radius: var(--radius);
+  padding: 44px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+  box-shadow: var(--shadow-md);
+}
+
+.panel-dark h2 {
+  color: var(--panel-text);
+  font-size: clamp(24px, 3vw, 30px);
+  margin: 0;
+  line-height: 1.15;
+}
+
+/* Always the same mint, in both themes: the panel's own background is
+   already fixed-dark regardless of site theme, so there's no need for this
+   accent to change with it — and the brighter lime read as too harsh here
+   against the panel's dark green. */
+.panel-dark h2 .accent {
+  color: var(--bright-green);
+}
+
+.panel-dark p {
+  color: var(--panel-muted);
+  font-size: 15.5px;
+  margin: 0;
+  max-width: 42ch;
+}
+
+.panel-dark .panel-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.use-cases {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.use-case {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px;
+  border-radius: var(--radius-sm);
+}
+
+.use-case:hover {
+  background: var(--surface-2);
+}
+
+.use-case .glyph {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--green-tint);
+  color: var(--green);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.use-case .glyph svg {
+  width: 22px;
+  height: 22px;
+}
+
+.use-case h3 {
+  font-size: 16px;
+  margin: 0 0 4px;
+}
+
+.use-case p {
+  font-size: 14px;
   color: var(--muted);
-  font-size: 17px;
+  margin: 0;
 }
 
 .about-note {
   max-width: 560px;
   margin: 32px auto 0;
   text-align: center;
-  color: var(--text);
-  font-size: 15px;
-  font-weight: 560;
-}
-
-/* Small accent label above a section heading — same type styling as the
-   header nav links, just uppercase and a little looser. */
-.eyebrow {
-  text-align: center;
-  margin: 0 0 14px;
-}
-
-.eyebrow-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 14px;
-  font-weight: 500;
   color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 5px 14px 5px 12px;
+  font-size: 14.5px;
+  font-weight: 600;
+}
+
+/* -------------------------------------------------------------- features */
+
+.features {
+  padding: 56px 0;
 }
 
 .grid {
@@ -442,34 +681,40 @@ header .wrap {
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 24px;
+  padding: 28px;
   box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.features .card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
 }
 
 .card .glyph {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
   background: var(--green-tint);
   color: var(--green);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 16px;
+  margin-bottom: 18px;
 }
 
 .card .glyph svg {
-  width: 20px;
-  height: 20px;
+  width: 24px;
+  height: 24px;
 }
 
 .card h3 {
-  font-size: 16px;
+  font-size: 17px;
   margin: 0 0 8px;
 }
 
 .card p {
-  font-size: 14px;
+  font-size: 14.5px;
   color: var(--muted);
   margin: 0;
 }
@@ -478,11 +723,16 @@ header .wrap {
 
 .security {
   padding: 48px 0;
-  border-top: 1px solid var(--border);
 }
 
 .security .wrap {
-  max-width: 720px;
+  max-width: var(--max-width-narrow);
+}
+
+.security h2 {
+  text-align: center;
+  font-size: 28px;
+  margin: 0 0 40px;
 }
 
 .security ul {
@@ -516,20 +766,207 @@ header .wrap {
   color: var(--muted);
 }
 
-/* ------------------------------------------------------------------- faq */
+/* Full-bleed Security section, breaking out of the centered .wrap for a
+   bolder statement — same page background and text tokens as every other
+   section (Features included) in both themes, just edge-to-edge. Scoped
+   to #security so it never touches privacy.html/terms.html, which reuse the
+   plain ".security" class as a generic legal-copy container. */
+#security.security-band {
+  padding: 72px 0;
+}
 
-.faq {
-  padding: 48px 0 64px;
+#security.security-band .wrap {
+  max-width: var(--max-width);
+}
+
+#security.security-band h2 {
+  font-size: clamp(26px, 4vw, 36px);
+  max-width: 640px;
+  margin: 0 auto 48px;
+}
+
+.security-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0;
   border-top: 1px solid var(--border);
 }
 
+.security-item {
+  padding: 28px 22px 32px;
+  border-left: 1px solid var(--border);
+}
+
+.security-item:first-child {
+  border-left: none;
+}
+
+.security-item .num {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--heading);
+  margin-bottom: 12px;
+}
+
+.security-item p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.security-band .fine {
+  margin: 40px auto 0;
+  max-width: var(--max-width-narrow);
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+/* An explicit choice of theme must win over the system's own preference for
+   these rules too, the same way it already does for the color tokens above
+   (:root[data-theme="light/dark"] beats a bare :root inside a media query on
+   specificity alone) — otherwise picking "light" while the OS prefers dark
+   left these few rules stuck showing their dark-mode colors. */
+:root[data-theme="light"] .features h2 .accent,
+:root[data-theme="light"] .faq h2 .accent,
+:root[data-theme="light"] .security-band h2 .accent {
+  color: var(--muted);
+}
+
+:root[data-theme="light"] .security-item .num {
+  color: var(--heading);
+}
+
+:root[data-theme="light"] .btn:not(.btn-ghost) {
+  background: var(--green);
+  color: var(--on-green);
+}
+
+:root[data-theme="light"] .btn:not(.btn-ghost):hover {
+  background: var(--green-hover);
+}
+
+:root[data-theme="light"] .btn-ghost {
+  background: var(--bg);
+  color: var(--green);
+  border-color: var(--green);
+}
+
+:root[data-theme="light"] .btn-ghost:hover {
+  background: var(--green-tint);
+}
+
+/* The rules above are more specific than .panel-dark's own plain button
+   rules (the [data-theme] attribute selector outweighs .panel-dark's one
+   extra class), so without these it would incorrectly paint "See features"
+   plain dark-green and "See security" plain outline instead of panel-dark's
+   fixed bright-green / white-outline look. */
+:root[data-theme="light"] .panel-dark .btn:not(.btn-ghost) {
+  background: var(--bright-green);
+  color: #142822;
+}
+
+:root[data-theme="light"] .panel-dark .btn:not(.btn-ghost):hover {
+  background: color-mix(in srgb, var(--bright-green) 85%, white);
+}
+
+:root[data-theme="light"] .panel-dark .btn-ghost {
+  background: var(--panel-bg);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+:root[data-theme="light"] .panel-dark .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ------------------------------------------------------ dark mode tweaks */
+
+/* All heading accents (the lighter/bolder word or line inside a two-tone
+   heading) share one highlight color in dark mode, instead of each section
+   keeping its light-mode hue (grey everywhere else) — keeps every headline
+   reading the same way. (.panel-dark's own accent is the same mint in both
+   themes already — see its base rule — so it needs no entry here.) */
+@media (prefers-color-scheme: dark) {
+  .features h2 .accent,
+  .faq h2 .accent,
+  .security-band h2 .accent {
+    color: #7adcb5;
+  }
+}
+
+:root[data-theme="dark"] .features h2 .accent,
+:root[data-theme="dark"] .faq h2 .accent,
+:root[data-theme="dark"] .security-band h2 .accent {
+  color: #7adcb5;
+}
+
+/* The Security numbers (01-05) are dark green in light mode (var(--heading)'s
+   light-mode value) — in dark mode, where --heading turns off-white, they
+   stay the lime accent instead. (The eyebrow-pill dot used to follow this
+   same light/dark split, but is now the theme-invariant bright-green used
+   everywhere else — see its own rule above — so it needs no entry here.) */
+@media (prefers-color-scheme: dark) {
+  .security-item .num {
+    color: var(--lime);
+  }
+}
+
+:root[data-theme="dark"] .security-item .num {
+  color: var(--lime);
+}
+
+/* "Notify me at launch" gets a dedicated bright-green background with
+   dark-green text in dark mode. ("See features", inside .panel-dark,
+   already has this exact look in both themes via its own base rule, so it
+   needs no entry here.) */
+@media (prefers-color-scheme: dark) {
+  .btn:not(.btn-ghost) {
+    background: var(--bright-green);
+    color: #142822;
+  }
+  .btn:not(.btn-ghost):hover {
+    background: color-mix(in srgb, var(--bright-green) 85%, white);
+  }
+}
+
+:root[data-theme="dark"] .btn:not(.btn-ghost) {
+  background: var(--bright-green);
+  color: #142822;
+}
+
+:root[data-theme="dark"] .btn:not(.btn-ghost):hover {
+  background: color-mix(in srgb, var(--bright-green) 85%, white);
+}
+
+/* Same values as the generic rule above, so this is a no-op today — kept
+   explicit (rather than relying on that coincidence) so .panel-dark's button
+   can't silently go stale if the generic dark button color ever changes. */
+:root[data-theme="dark"] .panel-dark .btn:not(.btn-ghost) {
+  background: var(--bright-green);
+  color: #142822;
+}
+
+:root[data-theme="dark"] .panel-dark .btn:not(.btn-ghost):hover {
+  background: color-mix(in srgb, var(--bright-green) 85%, white);
+}
+
+/* ------------------------------------------------------------------- faq */
+
+.faq {
+  padding: 56px 0 72px;
+}
+
 .faq .wrap {
-  max-width: 720px;
+  max-width: var(--max-width-narrow);
 }
 
 .faq-item {
   border-bottom: 1px solid var(--border);
-  padding: 18px 0;
+  padding: 20px 0;
 }
 
 .faq-item:first-child {
@@ -537,12 +974,12 @@ header .wrap {
 }
 
 .faq-item h3 {
-  font-size: 16px;
+  font-size: 16.5px;
   margin: 0 0 6px;
 }
 
 .faq-item p {
-  font-size: 14px;
+  font-size: 14.5px;
   color: var(--muted);
   margin: 0;
 }
@@ -551,7 +988,7 @@ header .wrap {
 
 footer {
   border-top: 1px solid var(--border);
-  padding: 28px 0 40px;
+  padding: 32px 0 44px;
   text-align: center;
   color: var(--muted);
   font-size: 13px;
@@ -563,6 +1000,12 @@ footer a {
 }
 
 /* --------------------------------------------------------------- mobile */
+
+@media (max-width: 860px) {
+  .split {
+    grid-template-columns: 1fr;
+  }
+}
 
 @media (max-width: 720px) {
   .grid {
@@ -584,5 +1027,14 @@ footer a {
   }
   .nav {
     gap: 14px;
+  }
+  .security-item {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-top: 22px;
+    padding-bottom: 32px;
+  }
+  .security-grid {
+    border-top: none;
   }
 }
