@@ -618,7 +618,7 @@ header .wrap {
 
 .use-case {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   gap: 16px;
   padding: 14px;
   border-radius: var(--radius-sm);
