@@ -984,6 +984,30 @@ header .wrap {
   margin: 0;
 }
 
+/* -------------------------------------------------------------------- cta */
+
+.cta {
+  padding: 16px 0 72px;
+}
+
+.cta .wrap {
+  max-width: var(--max-width-narrow);
+  text-align: center;
+  background: var(--green-tint);
+  border-radius: var(--radius);
+  padding: 56px 32px;
+}
+
+.cta h2 {
+  font-size: clamp(24px, 3.4vw, 32px);
+  margin: 0 0 10px;
+}
+
+.cta p {
+  color: var(--muted);
+  margin: 0 0 28px;
+}
+
 /* ---------------------------------------------------------------- footer */
 
 footer {
